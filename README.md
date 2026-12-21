@@ -3,9 +3,9 @@
 
 Backend mimarileri, temiz kod (clean code) prensipleri ve ölçeklenebilir sistemler üzerine odaklanmış bir yazılım geliştiricisiyim. Şu anda modern .NET teknolojileri ile kurumsal çözümler üretiyorum.
 
-- 🔭 Şu anda **[Finans Yönetim Sistemi]** üzerinde çalışıyorum.
-- 🌱 **Microservices** ve **Cloud Native** mimariler hakkında araştırmalar yapıyorum.
+- 🔭 Şu anda **[Kişisel Projeler]** üzerinde çalışıyorum.
 - 💬 Bana **C#, .NET Core, Entity Framework ve SQL** hakkında her şeyi sorabilirsin mümkün mertebe çözüm odaklı olabilirim.
+-   Ağ ve güvenlik konularıyla ilgileniyorum.
 - 📫 Bana ulaşmak için: **[furkanarslan0811@gmail.com]**
 
 ---
